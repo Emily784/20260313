@@ -1,0 +1,77 @@
+html{
+    /*border: solid 1px red; /* 這裡是針對html元素的樣式，讓整個網頁有紅色的邊框 */
+    /*background-color: aqua; /* 設定html元素的背景顏色為水藍色 */
+    height: 100%; /* 設定html元素的高度為100%，讓它占滿整個瀏覽器視窗 */
+    width: 100%; /* 設定html元素的寬度為100%，讓它占滿整個瀏覽器視窗 */
+}
+
+body{
+    /*border: solid 1px blue; /* 這裡是針對body元素的樣式，讓body元素有藍色的邊框 */
+    background-color: beige; /* 設定body元素的背景顏色為米色 */
+    height: 100%; /* 設定body元素的高度為100%，讓它占滿整個html元素 */
+    width: 100%; /* 設定body元素的寬度為100%，讓它占滿整個html元素 */
+    /*overflow: auto; /* 設定body元素的overflow屬性為auto，當內容超出body元素的範圍時，會自動顯示滾動條 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    border: 2px solid black; /* 這裡是針對class為card的元素的樣式，讓它有黑色的邊框以凸顯卡片 */
+    background-color: pink; /* 設定class為card的元素的背景顏色為粉紅色 */
+    height: 600px; /* 設定class為card的元素的高度為200像素 */
+    width: 800px; /* 設定class為card的元素的寬度為200像素 */
+    display: flex;
+    margin: 0 auto;
+}
+
+.left{
+    /*border: solid 1px orange; /* 這裡是針對class為left的元素的樣式，讓它有橙色的邊框 */
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 30%;
+}
+.right{
+    /*border: solid 1px purple; /* 這裡是針對class為right的元素的樣式，讓它有紫色的邊框 */
+    background-color: pink; /* 設定class為right的元素的背景顏色為粉色 */
+    width: 70%;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    flex: 1;
+}
+
+li p {
+    display: none;
+}
+
+li h3 {
+    background-color: brown;
+    color: white;
+    padding: 10px;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+li a:hover h3 {
+    animation: shake 0.5s;
+}
+
+li a:hover ~ p {
+    display: block;
+}
